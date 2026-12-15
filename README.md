@@ -6,7 +6,7 @@ Select a client's message, click **Scan this page**, review the suggested price 
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/artist-commission-tracker/nnjioachmihibpngbgciifombanlajad) · [Live dashboard](https://commission-tracker-dashboard.onrender.com) · [Privacy policy](https://commission-tracker-dashboard.onrender.com/privacy.html)
 
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](docs/screenshots/dashboard.jpeg)
 ![Scanning a Discord chat](docs/screenshots/review-on-discord.jpeg)
 ![The popup](docs/screenshots/popups.jpeg)
 
