@@ -66,7 +66,7 @@ async function scan() {
   try {
     pending = await chrome.tabs.sendMessage(tab.id, { type: 'scan' });
   } catch {
-    return say('Open a Vgen, Twitter/X or Discord page (reload it if it was already open) and try again.');
+        return say('Open a supported page (such as X/Twitter or Discord), reload it if it was already open, and try again.');
   }
   if (!pending || pending.error) return say("Couldn't read this page. Select the commission text with your mouse and try again.");
   if (!pending.scanned) return say('This tab is running an older version of the scanner. Reload the tab (F5) and scan again.');

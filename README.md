@@ -4,7 +4,7 @@ A Chrome extension, web dashboard and REST API that help freelance artists keep 
 
 Select a client's message, click **Scan this page**, review the suggested price and deadline, and sync it to your tracker. A dashboard keeps everything in one place, and desktop notifications warn you before a deadline.
 
-[Live dashboard](https://commission-tracker-dashboard.onrender.com) · [Chrome Web Store](#) *(add the link once approved)* · [Privacy policy](https://commission-tracker-dashboard.onrender.com/privacy.html)
+[Chrome Web Store](https://chromewebstore.google.com/detail/artist-commission-tracker/nnjioachmihibpngbgciifombanlajad) · [Live dashboard](https://commission-tracker-dashboard.onrender.com) · [Privacy policy](https://commission-tracker-dashboard.onrender.com/privacy.html)
 
 ![Dashboard](docs/screenshots/dashboard.png)
 ![Scanning a Discord chat](docs/screenshots/review-on-discord.jpeg)
